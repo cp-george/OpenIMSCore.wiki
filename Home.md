@@ -7,3 +7,7 @@ or separately:
 ./icscf.sh  
 ./scscf.sh  
 ./fhoss.sh
+
+For testing on your network, you must change the ip address and domain name according to your network.
+
+Enjoy.
